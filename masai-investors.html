@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Masai Investors</title>
+  <style>
+    /* Paste the entire CSS from Option A's style.css here */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", Roboto, Arial, sans-serif; background: #f6f8fb; color: #222; line-height: 1.4; }
+    .site-header { display:flex; align-items:center; justify-content:space-between; padding:20px 30px; background:#fff; border-bottom:1px solid #e6e9ef; }
+    .site-header .logo img { height:48px; }
+    .main-nav ul { list-style:none; display:flex; gap:16px; }
+    .main-nav a { text-decoration:none; color:#333; font-weight:600; }
+    .container { max-width: 1100px; margin: 30px auto; padding: 20px; }
+    .hero { display:flex; gap:30px; align-items:center; background:linear-gradient(180deg,#fff,#fbfdff); padding:30px; border-radius:12px; box-shadow:0 6px 20px rgba(12,24,48,0.06); }
+    .hero-left { flex:1; } .hero-right { flex:1; display:flex; justify-content:center; }
+    h1{ font-size:28px; margin-bottom:10px; color: #09203f; }
+    .subtitle{ color:#4b5563; margin-bottom:16px; }
+    .cta{ display:flex; gap:10px; }
+    .btn{ padding:10px 16px; border-radius:8px; border:1px solid #cbd5e1; background:#fff; cursor:pointer; font-weight:600; }
+    .btn.primary{ background:linear-gradient(90deg,#4f46e5,#06b6d4); color:#fff; border:none; }
+    .investors-grid{ margin-top:28px; } .grid{ display:flex; gap:18px; flex-wrap:wrap; }
+    .card{ background:#fff; width:calc(33.333% - 12px); padding:16px; border-radius:10px; border:1px solid #e6e9ef; box-shadow:0 4px 14px rgba(12,24,48,0.04); text-align:center; }
+    .card img{ width:100%; height:120px; object-fit:cover; border-radius:6px; margin-bottom:10px; }
+    .site-footer{ text-align:center; margin:40px 0 80px; color:#6b7280; font-size:13px; }
+    @media (max-width:800px){ .hero{ flex-direction:column; } .card{ width:100%; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2024-10-29/Screenshot%202024-10-29%20151623_274160.png" alt="Masai logo">
+    </div>
+    <nav class="main-nav">
+      <ul><li><a href="#">Home</a></li><li><a href="#">Investors</a></li><li><a href="#">About</a></li></ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Masai Investors</h1>
+        <p class="subtitle">Connecting founders with the right investors. Explore opportunities, portfolios and insights.</p>
+        <div class="cta"><button class="btn primary">Get Started</button><button class="btn">Learn More</button></div>
+      </div>
+      <div class="hero-right">
+        <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2024-10-29/Screenshot%202024-10-29%20151623_274160.png" alt="Investors image">
+      </div>
+    </section>
+
+    <section class="investors-grid">
+      <h2>Featured Investors</h2>
+      <div class="grid">
+        <div class="card"><img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2024-10-29/Screenshot%202024-10-29%20151623_274160.png" alt=""><h3>Investor One</h3><p>Focus: edtech, early-stage</p></div>
+        <div class="card"><img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2024-10-29/Screenshot%202024-10-29%20151623_274160.png" alt=""><h3>Investor Two</h3><p>Focus: SaaS, growth</p></div>
+        <div class="card"><img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2024-10-29/Screenshot%202024-10-29%20151623_274160.png" alt=""><h3>Investor Three</h3><p>Focus: consumer, product</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Masai Investors — practice project</p>
+  </footer>
+</body>
+</html>
