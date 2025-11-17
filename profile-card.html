@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profile Card</title>
+  <style>
+    /* Container - card must be 300x400 with padding, border, shadow, rounded */
+    .card {
+      width: 300px;
+      height: 400px;
+      margin: auto;                 /* center horizontally */
+      margin-top: 40px;             /* push card a little down */
+      padding: 20px;                /* padding inside card */
+      border: 2px solid black;      /* border required */
+      border-radius: 15px;          /* rounded corners */
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15); /* subtle shadow */
+      background: #ffffff;
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+      box-sizing: border-box;       /* include padding in width/height */
+    }
+
+    /* Profile image positioned at top, circular, width 150px */
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;   /* circle */
+      object-fit: cover;    /* cover keeps aspect without stretching */
+      display: block;
+      margin: 0 auto;       /* center the image */
+    }
+
+    /* Name and description styles */
+    h2 {
+      margin-top: 14px;
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    p {
+      margin: 0;
+      color: #555;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    /* Page background so the card shows nicely */
+    body {
+      background: #f2f4f7;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" role="region" aria-label="Profile card">
+    <!-- Use an online placeholder image so you don't need any local file -->
+    <img class="profile-img" src="https://via.placeholder.com/150" alt="Profile picture of Pravalika">
+    <h2>Pravalika Goud</h2>
+    <p>Student • Learner • Coder in progress. Loves drawing and building simple projects.</p>
+  </div>
+
+</body>
+</html>

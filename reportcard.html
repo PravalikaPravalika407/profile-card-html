@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        header {
+            background-color: lightgray;
+            padding: 10px;
+        }
+        img {
+            width: 100px;
+            border-radius: 50%;
+        }
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 70%;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        footer {
+            margin-top: 20px;
+        }
+        button {
+            background-color: green;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Student Report Card</h1>
+    </header>
+
+    <main>
+        <h3>Name: Pravalika</h3>
+        <h3>Gender: Female</h3>
+        <h3>Class: 10</h3>
+        <h3>Section: A</h3>
+        <h3>Year: 2025-2026</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Sample_User_Icon.png" alt="Profile Picture">
+
+        <h2>Marks Table</h2>
+        <table>
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+                <th>Out of</th>
+            </tr>
+            <tr><td>English</td><td>90</td><td>100</td></tr>
+            <tr><td>Maths</td><td>88</td><td>100</td></tr>
+            <tr><td>Science</td><td>92</td><td>100</td></tr>
+            <tr><td>Social</td><td>85</td><td>100</td></tr>
+            <tr><td>Telugu</td><td>95</td><td>100</td></tr>
+            <tr>
+                <td colspan="2"><b>Total: 450 / 500</b></td>
+                <td><b>Signature: ______</b></td>
+            </tr>
+        </table>
+
+        <p><b>Remarks:</b> Excellent performance!</p>
+    </main>
+
+    <footer>
+        <button>Print Report Card</button>
+    </footer>
+
+</body>
+</html>

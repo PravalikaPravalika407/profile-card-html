@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+
+  <style>
+    /* Card Container */
+    .card {
+      width: 300px;
+      height: 400px;
+      padding: 20px;
+      margin: auto;
+      margin-top: 40px;
+      border: 2px solid black;
+      border-radius: 15px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Profile Image */
+    .card img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%; /* circle */
+      object-fit: cover;
+    }
+
+    /* Name and Description */
+    h2 {
+      margin-top: 15px;
+    }
+
+    p {
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="https://i.pinimg.com/736x/0d/0f/ce/0d0fce4778868511920115ab23f71e2c.jpg" alt="Profile">
+    <h2>Pravalika</h2>
+    <p>A hardworking and passionate learner who loves coding and creativity.</p>
+  </div>
+
+</body>
+</html>
